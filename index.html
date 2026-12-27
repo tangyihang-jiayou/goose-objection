@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>鹅有异议！ · 动物法庭</title>
+<meta name="description" content="披上西装当鹅律师，抓破绽、甩证据、拍桌子！八桩离谱官司等你翻案。">
+<meta property="og:description" content="水豚泡澡算不算旷工？快替它辩护！另有 20 秒闪电庭。">
+<meta name="theme-color" content="#21cfca">
+<meta property="og:title" content="鹅有异议！">
+<meta property="og:image" content="https://tangyihang-jiayou.github.io/goose-objection/cover.jpg">
+<link rel="icon" href="icon.png">
+
+<style>
+@font-face{font-family:Court;src:url('court.woff2') format('woff2');font-weight:900;font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+html,body,main{margin:0;background:#21cfca;overscroll-behavior:none;overflow:hidden;position:fixed;inset:0;font:900 20px Court,"PingFang SC","Microsoft YaHei",sans-serif;color:#181629}
+main{isolation:isolate}
+#art,#inputs{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+button{position:absolute;padding:0;margin:0;background:none;border:none;color:transparent;cursor:pointer;font-size:1px;border-radius:14px}
+button:focus-visible{outline:4px dashed white;outline-offset:3px}
+#read{position:absolute;top:-100vh}
+#poster{display:none;position:absolute;inset:0;background:#181629dd;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:white;font-size:16px}
+#poster img{height:min(75dvh,150vw,calc(100dvh - 116px));max-width:94vw;object-fit:contain;box-shadow:0 6px 36px #07040e80;user-select:auto;-webkit-user-select:auto;-webkit-touch-callout:default}
+#poster button,#poster a{position:static;border:solid 3px #181629;background:#ffda35;border-radius:10px;color:#181629;padding:9px 22px;font:inherit;text-decoration:none;cursor:pointer;display:inline-block;margin:0 6px}
+#poster button{background:#fff8df}
+</style>
+</head>
+<body>
+<main aria-label="鹅有异议！">
+<canvas id="art" aria-hidden="true"></canvas><div id="read" aria-live="polite"></div>
+<div id="inputs"></div>
+<div id="poster" role="dialog" aria-label="庭审战报"><img alt="战报"><span>长按图片保存，或下载战报</span><div><button>返回</button><a download="鹅有异议-判决书.png">下载战报</a></div></div>
+</main>
+<script src="props.js"></script><script src="goose.js"></script><script src="crow.js"></script><script src="judge.js"></script>
+<script src="clients.js"></script><script src="cases.js"></script><script src="sound.js"></script><script src="art.js"></script><script src="blitz.js"></script><script src="game.js"></script>
+</body></html>
